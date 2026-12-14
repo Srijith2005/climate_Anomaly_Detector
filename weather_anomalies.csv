@@ -1,39 +1,39 @@
 city,latitude,longitude,Terrain_Zone,current_temp_c,baseline_mean_c,baseline_std,z_score,is_anomaly,Anomaly_Severity,feels_like_c,humidity_pct,precipitation_mm,wind_speed_kmh
-Ariyalur,11.1401,79.0786,South / Central TN,26.4,28.5,2.2,-0.95,False,Normal,30.1,82,0.0,12.6
-Chengalpattu,12.6825,79.9822,North TN,24.8,28.0,2.0,-1.6,True,Cold Wave,27.6,82,0.0,12.4
-Chennai,13.0827,80.2707,North TN,26.7,28.2,2.0,-0.75,False,Normal,29.2,69,0.0,11.1
-Coimbatore,11.0168,76.9558,Hilly / High Altitude,26.3,24.5,2.0,0.9,False,Normal,28.9,67,0.0,7.2
-Cuddalore,11.748,79.7714,North TN,26.3,28.0,2.1,-0.81,False,Normal,30.3,84,0.0,11.6
-Dharmapuri,12.1211,78.1582,North TN,25.0,26.5,2.2,-0.68,False,Normal,27.3,72,0.0,8.7
-Dindigul,10.3673,77.9803,South / Central TN,27.1,27.5,2.2,-0.18,False,Normal,31.6,77,0.0,5.8
-Erode,11.341,77.7172,South / Central TN,27.7,27.5,2.2,0.09,False,Normal,30.7,64,0.0,7.1
-Kallakurichi,11.7384,78.9639,North TN,26.5,28.0,2.2,-0.68,False,Normal,30.8,79,0.0,6.7
-Kanchipuram,12.8342,79.7036,North TN,25.7,28.0,2.1,-1.1,False,Normal,29.0,78,0.0,9.7
-Kanniyakumari,8.0883,77.5385,South / Central TN,28.5,27.0,1.8,0.83,False,Normal,31.3,70,0.0,16.2
-Karur,10.9601,78.0766,South / Central TN,28.1,28.5,2.3,-0.17,False,Normal,32.0,67,0.0,5.1
-Krishnagiri,12.5266,78.2146,North TN,24.1,25.8,2.2,-0.77,False,Normal,26.7,73,0.0,4.6
-Madurai,9.9252,78.1198,South / Central TN,27.1,28.8,2.2,-0.77,False,Normal,32.0,84,0.03,9.5
-Mayiladuthurai,11.1018,79.6521,South / Central TN,25.6,28.0,2.0,-1.2,False,Normal,30.3,90,0.0,8.9
-Nagapattinam,10.7656,79.8424,South / Central TN,26.8,28.0,2.0,-0.6,False,Normal,30.6,83,0.0,13.7
-Namakkal,11.2189,78.1674,South / Central TN,28.1,28.0,2.2,0.05,False,Normal,31.7,66,0.0,5.8
-Nilgiris,11.4916,76.7337,Hilly / High Altitude,16.1,15.5,2.0,0.3,False,Normal,16.9,87,0.0,3.5
-Perambalur,11.2342,78.8821,South / Central TN,26.5,28.2,2.2,-0.77,False,Normal,30.5,79,0.0,8.0
-Pudukkottai,10.3833,78.8,South / Central TN,26.6,28.5,2.1,-0.9,False,Normal,31.0,86,0.0,11.4
-Ramanathapuram,9.3639,78.8395,South / Central TN,27.0,28.5,2.0,-0.75,False,Normal,31.5,86,0.0,12.6
-Ranipet,12.9224,79.3331,North TN,25.2,28.0,2.2,-1.27,False,Normal,28.7,77,0.0,6.0
-Salem,11.6643,78.146,South / Central TN,27.1,27.5,2.2,-0.18,False,Normal,29.9,66,0.0,7.3
-Sivaganga,9.8433,78.4809,South / Central TN,26.4,28.5,2.2,-0.95,False,Normal,31.0,87,0.0,9.7
-Tenkasi,8.9593,77.3153,South / Central TN,26.2,27.0,2.0,-0.4,False,Normal,31.0,81,0.0,3.8
-Thanjavur,10.787,79.1378,South / Central TN,26.3,28.5,2.1,-1.05,False,Normal,30.5,87,0.0,12.7
-Theni,10.0104,77.4768,South / Central TN,27.8,26.5,2.2,0.59,False,Normal,31.6,66,0.0,3.1
-Thoothukudi,8.7642,78.1348,South / Central TN,27.0,28.2,1.9,-0.63,False,Normal,31.6,87,0.0,12.3
-Tiruchirappalli,10.7905,78.7047,South / Central TN,27.7,28.8,2.3,-0.48,False,Normal,31.5,76,0.0,11.4
-Tirunelveli,8.7139,77.7567,South / Central TN,26.6,28.5,2.1,-0.9,False,Normal,31.8,84,0.0,4.1
-Tirupathur,12.4926,78.5683,North TN,25.2,27.5,2.2,-1.05,False,Normal,28.1,70,0.0,5.0
-Tiruppur,11.1085,77.3411,South / Central TN,27.6,27.0,2.1,0.29,False,Normal,30.9,64,0.0,4.8
-Tiruvallur,13.1432,79.9098,North TN,24.7,28.0,2.1,-1.57,True,Cold Wave,27.7,81,0.0,10.6
-Tiruvannamalai,12.2253,79.0747,North TN,25.6,28.0,2.2,-1.09,False,Normal,29.7,79,0.0,4.0
-Tiruvarur,10.7711,79.6364,South / Central TN,26.0,28.0,2.0,-1.0,False,Normal,30.7,88,0.0,9.1
-Vellore,12.9165,79.1325,North TN,24.7,28.2,2.3,-1.52,True,Cold Wave,28.7,82,0.0,4.0
-Viluppuram,11.9401,79.4861,North TN,25.4,28.0,2.2,-1.18,False,Normal,29.4,87,0.0,9.7
-Virudhunagar,9.568,77.9624,South / Central TN,26.6,28.8,2.2,-1.0,False,Normal,31.0,85,0.05,10.8
+Ariyalur,11.1401,79.0786,South / Central TN,26.3,28.5,2.2,-1.0,False,Normal,30.0,85,0.0,14.5
+Chengalpattu,12.6825,79.9822,North TN,25.0,28.0,2.0,-1.5,True,Cold Wave,29.3,88,0.0,7.9
+Chennai,13.0827,80.2707,North TN,27.1,28.2,2.0,-0.55,False,Normal,30.9,77,0.0,10.3
+Coimbatore,11.0168,76.9558,Hilly / High Altitude,26.8,24.5,2.0,1.15,False,Normal,29.3,66,0.0,8.3
+Cuddalore,11.748,79.7714,North TN,26.8,28.0,2.1,-0.57,False,Normal,31.1,83,0.0,10.9
+Dharmapuri,12.1211,78.1582,North TN,25.4,26.5,2.2,-0.5,False,Normal,27.7,73,0.0,10.6
+Dindigul,10.3673,77.9803,South / Central TN,27.2,27.5,2.2,-0.14,False,Normal,30.7,77,0.0,11.9
+Erode,11.341,77.7172,South / Central TN,28.5,27.5,2.2,0.45,False,Normal,32.4,64,0.0,3.1
+Kallakurichi,11.7384,78.9639,North TN,26.2,28.0,2.2,-0.82,False,Normal,30.2,83,0.0,11.0
+Kanchipuram,12.8342,79.7036,North TN,25.2,28.0,2.1,-1.33,False,Normal,29.0,87,0.0,10.3
+Kanniyakumari,8.0883,77.5385,South / Central TN,27.8,27.0,1.8,0.44,False,Normal,31.8,81,0.0,15.4
+Karur,10.9601,78.0766,South / Central TN,28.3,28.5,2.3,-0.09,False,Normal,30.9,69,0.0,16.2
+Krishnagiri,12.5266,78.2146,North TN,24.8,25.8,2.2,-0.45,False,Normal,26.6,69,0.0,9.4
+Madurai,9.9252,78.1198,South / Central TN,27.0,28.8,2.2,-0.82,False,Normal,31.4,82,0.05,9.5
+Mayiladuthurai,11.1018,79.6521,South / Central TN,26.0,28.0,2.0,-1.0,False,Normal,30.6,87,0.0,8.9
+Nagapattinam,10.7656,79.8424,South / Central TN,27.4,28.0,2.0,-0.3,False,Normal,31.5,80,0.0,12.0
+Namakkal,11.2189,78.1674,South / Central TN,28.9,28.0,2.2,0.41,False,Normal,31.1,65,0.0,17.4
+Nilgiris,11.4916,76.7337,Hilly / High Altitude,16.8,15.5,2.0,0.65,False,Normal,16.8,70,0.0,2.2
+Perambalur,11.2342,78.8821,South / Central TN,26.5,28.2,2.2,-0.77,False,Normal,30.8,84,0.0,9.6
+Pudukkottai,10.3833,78.8,South / Central TN,25.3,28.5,2.1,-1.52,True,Cold Wave,30.9,96,0.2,5.2
+Ramanathapuram,9.3639,78.8395,South / Central TN,27.2,28.5,2.0,-0.65,False,Normal,32.7,88,0.0,8.2
+Ranipet,12.9224,79.3331,North TN,25.1,28.0,2.2,-1.32,False,Normal,28.8,86,0.0,11.1
+Salem,11.6643,78.146,South / Central TN,27.9,27.5,2.2,0.18,False,Normal,30.3,66,0.0,13.5
+Sivaganga,9.8433,78.4809,South / Central TN,25.9,28.5,2.2,-1.18,False,Normal,31.2,93,0.0,8.6
+Tenkasi,8.9593,77.3153,South / Central TN,24.2,27.0,2.0,-1.4,False,Normal,29.1,95,0.05,5.1
+Thanjavur,10.787,79.1378,South / Central TN,26.3,28.5,2.1,-1.05,False,Normal,30.6,87,0.0,12.3
+Theni,10.0104,77.4768,South / Central TN,27.2,26.5,2.2,0.32,False,Normal,31.1,74,0.05,8.0
+Thoothukudi,8.7642,78.1348,South / Central TN,27.4,28.2,1.9,-0.42,False,Normal,32.7,87,0.0,9.7
+Tiruchirappalli,10.7905,78.7047,South / Central TN,27.5,28.8,2.3,-0.57,False,Normal,31.6,80,0.0,13.0
+Tirunelveli,8.7139,77.7567,South / Central TN,26.5,28.5,2.1,-0.95,False,Normal,32.3,90,0.0,5.0
+Tirupathur,12.4926,78.5683,North TN,25.4,27.5,2.2,-0.95,False,Normal,28.7,73,0.0,4.4
+Tiruppur,11.1085,77.3411,South / Central TN,27.4,27.0,2.1,0.19,False,Normal,31.1,68,0.0,4.8
+Tiruvallur,13.1432,79.9098,North TN,24.8,28.0,2.1,-1.52,True,Cold Wave,28.9,87,0.0,7.0
+Tiruvannamalai,12.2253,79.0747,North TN,25.4,28.0,2.2,-1.18,False,Normal,29.3,86,0.0,10.3
+Tiruvarur,10.7711,79.6364,South / Central TN,26.4,28.0,2.0,-0.8,False,Normal,31.2,86,0.0,7.7
+Vellore,12.9165,79.1325,North TN,25.8,28.2,2.3,-1.04,False,Normal,28.6,77,0.0,12.0
+Viluppuram,11.9401,79.4861,North TN,25.6,28.0,2.2,-1.09,False,Normal,30.1,88,0.0,8.7
+Virudhunagar,9.568,77.9624,South / Central TN,24.5,28.8,2.2,-1.95,True,Cold Wave,29.0,90,0.35,6.0
